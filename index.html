@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aman Sharma | SAP FICO End-User & Accounts Executive</title>
+<meta name="description" content="Resume of Aman Sharma: SAP FICO (ECC 6.0 and S/4HANA), P2P, O2C, GST and TDS. Based in Delhi NCR.">
+<style>
+:root{
+  --shell:#354a5f; --shell-text:#fff; --bg:#f7f7f7; --card:#fff; --text:#32363a; --muted:#6a6d70;
+  --line:#d9d9d9; --blue:#0a6ed1; --blue-soft:#ebf5fe; --green:#107e3e; --green-soft:#f1fdf6; --gold:#e9730c;
+  --font:"72","72full",Arial,Helvetica,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --shell:#0d1520; --bg:#0b1118; --card:#16202b; --text:#eaecee; --muted:#9aabbc;
+    --line:#2d3b4a; --blue:#6ea8ff; --blue-soft:#13243d; --green:#7bd68f; --green-soft:#16281c; --gold:#ffa45c;
+  }
+}
+:root[data-theme="dark"]{
+  --shell:#0d1520; --bg:#0b1118; --card:#16202b; --text:#eaecee; --muted:#9aabbc;
+  --line:#2d3b4a; --blue:#6ea8ff; --blue-soft:#13243d; --green:#7bd68f; --green-soft:#16281c; --gold:#ffa45c;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.55}
+a{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+/* Shell bar */
+.shell{position:sticky;top:0;z-index:10;background:var(--shell);color:var(--shell-text);display:flex;align-items:center;gap:16px;padding:0 20px;height:48px}
+.logo{font-weight:700;font-size:15px;white-space:nowrap}
+.logo span{color:#89d1ff;font-weight:400}
+.shell nav{display:flex;gap:2px;margin-left:8px;overflow-x:auto}
+.shell nav a{color:#cfd8e1;text-decoration:none;padding:13px 12px;font-size:14px;white-space:nowrap;border-bottom:3px solid transparent}
+.shell nav a:hover,.shell nav a.on{color:#fff;border-bottom-color:#89d1ff}
+.shell .sp{flex:1}
+.cmd{display:flex;align-items:center;background:#2b3d50;border:1px solid #5b738b;border-radius:6px;padding:0 8px;height:30px}
+.cmd b{color:#89d1ff;font-size:12px;margin-right:6px;font-weight:600}
+.cmd input{background:none;border:0;color:#fff;font:inherit;font-size:13px;width:110px;outline:none}
+.cmd:focus-within{border-color:#89d1ff}
+.theme{background:none;border:1px solid #5b738b;color:#fff;border-radius:6px;height:30px;padding:0 10px;font:inherit;font-size:13px;cursor:pointer}
+
+main{max-width:1120px;margin:0 auto;padding:20px}
+
+/* Object page header */
+.head{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:12px;padding:24px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center top;border:3px solid var(--card);box-shadow:0 0 0 2px var(--blue)}
+.head h1{margin:0;font-size:28px;line-height:1.2}
+.head .role{color:var(--muted);margin:4px 0 12px;font-size:16px}
+.status{display:inline-block;background:var(--green-soft);color:var(--green);border:1px solid var(--green);border-radius:6px;padding:2px 10px;font-size:13px;font-weight:600}
+.facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px 24px;border-top:1px solid var(--line);padding-top:16px;font-size:14px}
+.facts dt{color:var(--muted);font-size:13px}
+.facts dd{margin:0;font-weight:600;word-break:break-word}
+
+/* KPI tiles */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.kpi small{color:var(--muted);font-size:13px}
+.kpi strong{display:block;font-size:34px;line-height:1.2;font-weight:300;color:var(--blue)}
+.kpi p{margin:2px 0 0;font-size:13px}
+
+section{margin-top:28px}
+h2{font-size:20px;margin:0 0 12px;font-weight:700}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+
+/* Launchpad */
+.launch-top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px}
+.launch-top p{margin:0;color:var(--muted);font-size:13px}
+.groups{display:grid;gap:18px}
+.group h3{margin:0 0 8px;font-size:14px;color:var(--muted);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:84px;display:flex;flex-direction:column;justify-content:space-between}
+.tile:hover{border-color:var(--blue)}
+.tile code{font-size:16px;font-weight:700;color:var(--blue);font-family:inherit}
+.tile span{font-size:13px;color:var(--muted);line-height:1.3}
+.tile.hit{background:var(--blue-soft);border-color:var(--blue)}
+.tile.dim{opacity:.35}
+#detail{margin-top:12px;background:var(--blue-soft);border-left:4px solid var(--blue);border-radius:6px;padding:10px 14px;font-size:14px;min-height:44px}
+
+/* Timeline */
+.job h3{margin:0;font-size:16px}
+.job .meta{color:var(--muted);font-size:13px;margin:2px 0 8px}
+ul{margin:0;padding-left:20px}
+li{margin:6px 0}
+.step{border-left:2px solid var(--blue);padding-left:16px;margin-bottom:18px;position:relative}
+.step:before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--blue)}
+.step:last-child{margin-bottom:0}
+
+/* Skills table */
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{width:150px;color:var(--muted);font-weight:600;background:var(--bg)}
+tr:last-child th,tr:last-child td{border-bottom:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--blue-soft);color:var(--blue);border-radius:6px;padding:2px 9px;font-size:13px}
+
+.cert{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.cert:last-child{border-bottom:0}
+.cert small{color:var(--muted);white-space:nowrap}
+
+.contact{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;border-radius:8px;padding:9px 16px;font-weight:600;font-size:14px}
+.btn.alt{background:var(--card);color:var(--blue);border:1px solid var(--blue)}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:28px 20px}
+
+@media (max-width:760px){
+  .two{grid-template-columns:1fr}
+  .head{grid-template-columns:1fr}
+  .cmd input{width:70px}
+  .shell nav{display:none}
+  th{width:110px}
+}
+@media print{.shell,.theme,#detail{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+
+<header class="shell">
+  <div class="logo">Aman Sharma <span>| Resume</span></div>
+  <nav aria-label="Sections">
+    <a href="#overview" class="on">Overview</a>
+    <a href="#launchpad">T-codes</a>
+    <a href="#experience">Experience</a>
+    <a href="#project">Project</a>
+    <a href="#skills">Skills</a>
+    <a href="#learning">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="sp"></div>
+  <label class="cmd" title="Type a T-code such as FB60 to find it on the launchpad">
+    <b>/n</b><input id="cmd" type="text" placeholder="Try FB60" autocomplete="off" aria-label="Transaction code">
+  </label>
+  <button class="theme" id="theme" type="button">Theme</button>
+</header>
+
+<main id="overview">
+  <div class="head">
+    <img class="avatar" src="aman.jpg" alt="Photo of Aman Sharma" width="120" height="120">
+    <div>
+      <h1>Aman Sharma</h1>
+      <p class="role">Accounts Executive | SAP FICO End-User | P2P and O2C</p>
+      <span class="status">Available to join immediately</span>
+    </div>
+    <dl class="facts">
+      <div><dt>Location</dt><dd>Delhi NCR (Noida / Gurugram)</dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+917900662789">+91 7900662789</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:asharmajio6025@gmail.com">asharmajio6025@gmail.com</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/aman-sharma-sap">aman-sharma-sap</a></dd></div>
+    </dl>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><small>Entries posted in sandbox</small><strong>100+</strong><p>GL, vendor and customer</p></div>
+    <div class="kpi"><small>SAP versions practised</small><strong>2</strong><p>ECC 6.0 and S/4HANA</p></div>
+    <div class="kpi"><small>Customers and suppliers tracked</small><strong>30+</strong><p>Payments and overdue follow-up</p></div>
+    <div class="kpi"><small>Products managed</small><strong>50+</strong><p>Stock and deliveries</p></div>
+  </div>
+
+  <section class="panel" aria-labelledby="sum">
+    <h2 id="sum">Summary</h2>
+    <p style="margin:0;max-width:75ch">I’m a Commerce graduate working part-time in business operations at a healthcare supply business, where I handle invoicing, payment tracking and records by hand. To do that same work in a proper system, I trained in SAP FICO (ECC 6.0 and S/4HANA) and practised posting vendor and customer invoices, running payments through F110, reconciling bank statements and handling GST and TDS entries in a sandbox. I’m looking for a full-time accounts role in Delhi NCR where I can use SAP every day, and I can join immediately.</p>
+  </section>
+
+  <section id="launchpad" aria-labelledby="lp">
+    <div class="launch-top">
+      <h2 id="lp">T-codes I use</h2>
+      <p>Select a tile, or type a code in the command field above.</p>
+    </div>
+    <div class="groups" id="groups"></div>
+    <div id="detail" aria-live="polite">Select a transaction to see what I use it for.</div>
+  </section>
+
+  <section id="experience" aria-labelledby="ex">
+    <h2 id="ex">Professional experience</h2>
+    <div class="panel">
+      <div class="job">
+        <h3>Business Operations Assistant (Part-time)</h3>
+        <div class="meta">Madhav Healthcare, Agra, Uttar Pradesh | Mar 2024 to present</div>
+        <ul>
+          <li>Ran daily operations of a healthcare supply business: supplier coordination, deliveries and stock tracking for 50+ products.</li>
+          <li>Tracked payments from 30+ customers and suppliers by hand and followed up on overdue balances.</li>
+          <li>Prepared invoices and purchase documents manually and kept the business records in Excel.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="project" aria-labelledby="pj">
+    <h2 id="pj">Project</h2>
+    <div class="panel">
+      <div class="job">
+        <h3>SAP FICO Accounting and Integration Simulation (sandbox)</h3>
+        <div class="meta">Sep 2026</div>
+        <div class="step"><strong>Set up the enterprise structure.</strong> Company Code, Chart of Accounts, Fiscal Year Variant and tolerance groups, built from scratch.</div>
+        <div class="step"><strong>Ran full P2P and O2C cycles.</strong> Posted over 100 GL, vendor and customer entries (FB50, FB60, FB70) and cleared the open items.</div>
+        <div class="step"><strong>Paid vendors and reconciled the bank.</strong> Used F-53 and the automatic payment program (F110), then matched bank statements to the sub-ledgers with FF67.</div>
+        <div class="step"><strong>Configured Indian GST and TDS.</strong> Applied the tax codes while posting invoices and checked the tax ledgers against the Trial Balance.</div>
+        <div class="step"><strong>Handled assets and month-end.</strong> Created asset masters (AS01), ran monthly depreciation (AFAB) and checked balances in FAGLL03 and FS10N.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" aria-labelledby="sk">
+    <h2 id="sk">Skills</h2>
+    <div class="panel" style="padding:0;overflow:hidden">
+      <table>
+        <tr><th>SAP modules</th><td><div class="chips"><span class="chip">FI-GL</span><span class="chip">FI-AP</span><span class="chip">FI-AR</span><span class="chip">FI-AA</span><span class="chip">Bank Accounting</span><span class="chip">CO (cost and profit centres)</span></div></td></tr>
+        <tr><th>SAP versions</th><td>SAP GUI, ECC 6.0, S/4HANA Finance (Universal Journal / ACDOCA, Business Partner, Fiori overview)</td></tr>
+        <tr><th>Processes</th><td>P2P, O2C, R2R, automatic payment run, dunning, open item clearing, month-end and year-end closing</td></tr>
+        <tr><th>Set-up</th><td>Company Code, Chart of Accounts, Fiscal Year Variant, GL master, payment terms, tax codes; basics of FI-MM (OBYC) and FI-SD (VKOA) integration</td></tr>
+        <tr><th>Accounting and tax</th><td>Trial Balance, Financial Statements, Bank Reconciliation (BRS), GST input/output credit, TDS / withholding tax</td></tr>
+        <tr><th>Tools</th><td>MS Excel (VLOOKUP, Pivot Tables, Data Validation), Tally Prime</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="learning" aria-labelledby="ed">
+    <h2 id="ed">Training and education</h2>
+    <div class="two">
+      <div class="panel">
+        <h3 style="margin:0 0 8px;font-size:16px">Certifications</h3>
+        <div class="cert"><span>SAP FICO Consultant and End-User Training (ECC and S/4HANA), Accounts Home</span><small>Jul to Oct 2026</small></div>
+        <div class="cert"><span>Excel with Data Analysis, upGrad</span><small>Oct 2026</small></div>
+        <div class="cert"><span>Finance and Invoicing Mastery (GST, TDS), Proactiq</span><small>Sep 2026</small></div>
+        <div class="cert"><span>Practical Accounting and Tally Prime, Accounts Advice</span><small>Sep 2026</small></div>
+      </div>
+      <div class="panel">
+        <h3 style="margin:0 0 8px;font-size:16px">Education</h3>
+        <div class="cert"><span><strong>B.Com</strong>, R.B.S. College, Agra<br>CGPA 7.10</span><small>2021 to 2024</small></div>
+        <div class="cert"><span><strong>Class XII (Commerce)</strong>, Saraswati Vidya Mandir, Agra, CBSE<br>69%</span><small>2021</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="ct">
+    <h2 id="ct">Contact</h2>
+    <div class="panel contact">
+      <a class="btn" href="mailto:asharmajio6025@gmail.com">Send an email</a>
+      <a class="btn alt" href="tel:+917900662789">Call +91 7900662789</a>
+      <a class="btn alt" href="https://linkedin.com/in/aman-sharma-sap">Open LinkedIn</a>
+      <a class="btn alt" href="Aman_Sharma_Resume.pdf" download>Download resume (PDF)</a>
+    </div>
+  </section>
+</main>
+
+<footer>Aman Sharma | Delhi NCR | Built with plain HTML and CSS, hosted on GitHub Pages</footer>
+
+<script>
+var T=[
+["Posting",[["FB50","G/L account posting","Post journal entries directly to GL accounts."],["FB60","Enter vendor invoice","Book purchase invoices to the vendor sub-ledger (AP)."],["FB70","Enter customer invoice","Raise customer invoices in the AR sub-ledger."],["F-02","General posting","Post general journal entries."]]],
+["Payments",[["F-28","Incoming payment","Post customer receipts and clear open items."],["F-53","Outgoing payment","Post vendor payments and clear open invoices."],["F110","Automatic payment","Run the payment program for due vendor invoices."],["FF67","Manual bank statement","Enter bank statements and reconcile against sub-ledgers."]]],
+["Reports",[["FBL1N","Vendor line items","Review open and cleared vendor items."],["FBL5N","Customer line items","Review open and cleared customer items and follow up overdue balances."],["FAGLL03","G/L line items","Check month-end postings account by account."],["FS10N","G/L balances","Check balances and totals per account and period."]]],
+["Assets and cost",[["AS01","Create asset master","Set up fixed asset records."],["AFAB","Depreciation run","Run monthly depreciation postings."],["KS01","Create cost centre","Set up cost centres in CO."],["KSB1","Cost centre line items","Review actual costs booked to a cost centre."]]]
+];
+var g=document.getElementById("groups"),d=document.getElementById("detail"),tiles=[];
+T.forEach(function(grp){
+  var s=document.createElement("div");s.className="group";
+  s.innerHTML="<h3>"+grp[0]+"</h3>";
+  var w=document.createElement("div");w.className="tiles";
+  grp[1].forEach(function(t){
+    var b=document.createElement("button");b.type="button";b.className="tile";
+    b.innerHTML="<code>"+t[0]+"</code><span>"+t[1]+"</span>";
+    b.onclick=function(){show(t,b)};
+    b._t=t;tiles.push(b);w.appendChild(b);
+  });
+  s.appendChild(w);g.appendChild(s);
+});
+function show(t,b){
+  tiles.forEach(function(x){x.classList.remove("hit")});
+  if(b)b.classList.add("hit");
+  d.innerHTML="<strong>"+t[0]+"</strong>: "+t[1]+". "+t[2];
+}
+var cmd=document.getElementById("cmd");
+cmd.addEventListener("input",function(){
+  var q=cmd.value.trim().toUpperCase().replace(/^\/N/,"");
+  var found=null;
+  tiles.forEach(function(b){
+    b.classList.remove("hit","dim");
+    if(q){ if(b._t[0].replace("-","")===q.replace("-","")){b.classList.add("hit");found=b} else b.classList.add("dim"); }
+  });
+  if(found){show(found._t,found)}
+  else if(q){d.textContent="No transaction "+q+" on this launchpad. Try FB60, F110 or FBL1N."}
+});
+cmd.addEventListener("keydown",function(e){
+  if(e.key==="Enter"){document.getElementById("launchpad").scrollIntoView()}
+});
+var root=document.documentElement;
+document.getElementById("theme").onclick=function(){
+  var dark=root.getAttribute("data-theme")==="dark"||(!root.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme:dark)").matches);
+  root.setAttribute("data-theme",dark?"light":"dark");
+};
+var links=[].slice.call(document.querySelectorAll(".shell nav a"));
+var obs=new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle("on",l.getAttribute("href")==="#"+e.target.id)})}});
+},{rootMargin:"-40% 0px -55% 0px"});
+links.forEach(function(l){var s=document.querySelector(l.getAttribute("href"));if(s)obs.observe(s)});
+</script>
+</body>
+</html>
